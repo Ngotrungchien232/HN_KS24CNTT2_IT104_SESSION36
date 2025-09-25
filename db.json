@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Học Redux Toolkit",
+      "completed": true,
+      "priority": "HIGH"
+    },
+    {
+      "id": "e5bb",
+      "taskName": "hahahahaha",
+      "completed": false,
+      "priority": "MEDIUM"
+    }
+  ]
+}
